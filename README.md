@@ -4,8 +4,8 @@ This archive documents a donor-omission analysis of 33 paired cartilage samples 
 
 ## Versioned files
 
-- [Reproducibility archive, v1.0.0](https://github.com/1209433622cz-maker/raak-cartilage-reproducibility/releases/download/v1.0.0/ARP_Reproducibility_Archive.zip)
-- [SHA-256 checksum](https://github.com/1209433622cz-maker/raak-cartilage-reproducibility/releases/download/v1.0.0/SHA256SUMS.txt)
+- [Reproducibility archive, v1.0.1](https://github.com/1209433622cz-maker/raak-cartilage-reproducibility/releases/download/v1.0.1/ARP_Reproducibility_Archive.zip)
+- [SHA-256 checksum](https://github.com/1209433622cz-maker/raak-cartilage-reproducibility/releases/download/v1.0.1/SHA256SUMS.txt)
 
 The ZIP includes the specimen-to-accession maps, derived contrasts, omission summaries, analysis scripts, editable vector panels, and figure input tables. Its README gives commands for checking the results, recalculating the contrasts from the public sources, and rendering the figures.
 
